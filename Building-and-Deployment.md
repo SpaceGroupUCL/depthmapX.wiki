@@ -15,6 +15,16 @@ You should then be able to do the following in a cmd window:
     C:\code\depthmapX\build>qmake ..                              <-- run qmake on the main project file
     C:\code\depthmpaX\build>nmake                                 <-- invoke the MSVC command line build
 
+### Running the tests
+To run the unit tests, run:
+    
+    C:\code\depthmapX\build>cliTest\release\cliTest.exe
+    C:\code\depthmapX\build>GuiUnitTest\release\GuiUnitTest.exe
+    C:\code\depthmapX\build>genlibTest\release\genlibTest.exe
+    C:\code\depthmapX\build>salaTest\release\salaTest.exe
+
+For regression tests, see [Regression Testing]
+
 # Deployment
 The build phase will generate the required executables (.exe, .app) for running depthmapX in the system it was built in, but to distribute them, the various QT libraries need to be bundled with them.
 
