@@ -23,7 +23,7 @@ To run the unit tests, run:
     C:\code\depthmapX\build>genlibTest\release\genlibTest.exe
     C:\code\depthmapX\build>salaTest\release\salaTest.exe
 
-For regression tests, see [Regression Testing]
+For regression tests, see [[Regression Testing]]
 
 # Deployment
 The build phase will generate the required executables (.exe, .app) for running depthmapX in the system it was built in, but to distribute them, the various QT libraries need to be bundled with them.
