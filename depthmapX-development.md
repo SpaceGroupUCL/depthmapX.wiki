@@ -11,6 +11,6 @@ You need to install the full version of Qt5 on linux - e.g. following these step
 You need also to make sure you install gcc, clang, or both, and the make tool chain. If you want to debug, you also need to install gdb as QtCreator will use this as debugging engine.
 You should then be good to start QtCreator, and open the depthmapX.pro file in the top folder of the git repository. You might need to set up a kit in QtCreator with your Qt version, the compiler you want to use and the debugger.
 
-###Windows
+### Windows
 On Windows, you need a version of Visual Studio >= 2015 installed - the community version will do this is all open source software. You also need to install an open source version of Qt - make sure you get the version that supports MSVC, the default open source version for windows is with MinGW support and won't work for depthmapX!
 If you want to debug, you also need to install cdb (https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/)
