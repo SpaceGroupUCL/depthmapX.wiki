@@ -4,8 +4,10 @@ Generally, the build is very similar on all platforms - as a prerequisite, git, 
 
 ##Windows
 depthmapX on Windows uses the Microsoft Visual studio compiler and require MSVC 2015 or later as we started to rely heavily on C++-11 features. You need to go to https://www.qt.io/ and get an open source version of QT5 installed on your machine. 
+
 With Qt5 on the path and the command line compiler toolchain set up using the scripts provided by Microsoft (vsvars32.bat for 32 bit compiler, the 64 bit version is slightly more complicated).
-You should then be able to do the following:
+You should then be able to do the following in a cmd window:
+
     C:\code>git clone https://github.com/SpaceGroupUCL/depthmapX  <-- clone the git repo
     C:\code>cd depthmapX
     C:\code\depthmapX>md build                                    <-- create a folder for the build outpu
