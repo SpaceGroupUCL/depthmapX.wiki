@@ -25,6 +25,39 @@ To run the unit tests, run:
 
 For regression tests, see [[Regression Testing]]
 
+To run the freshly built depthmapX:
+    C:\code\depthmapX\build>GuiApp/release/depthmapX.exe
+
+## Linux
+Linux development and testing is carried out on Ubuntu 16.04LTS at the moment - any other distributions might just work, but are not tested. 
+Required compilers are clang >= LLVM 3.4 or gcc >= 4.8.4
+You can either install an open source QT5 from https://qt.io (https://wiki.qt.io/Install_Qt_5_on_Ubuntu) or use a version from launchpad, e.g. https://launchpad.net/~beineri/+archive/ubuntu/opt-qt58-trusty
+You will also need python >= 3.5 to run the regression tests.
+
+Alternatively, there is a docker image available to run depthmapX builds, if you have docker installed you can run 
+    docker run -it blackseamonster/depthmapx-buildenv
+
+With all this installed, you should be able to build depthmapX in a shell (example from the docker build image)
+
+    root@d9ccf58f65ab:/code/depthmapX# mkdir build
+    root@d9ccf58f65ab:/code/depthmapX# cd build
+    root@d9ccf58f65ab:/code/depthmapX/build# /opt/qt57/bin/qmake -spec linux-g++ ..
+    root@d9ccf58f65ab:/code/depthmapX/build# make
+
+If you want to use CLang for building depthmapX, use the respective build spec for qmake:
+
+    root@d9ccf58f65ab:/code/depthmapX/build# /opt/qt57/bin/qmake -spec linux-clang ..
+
+Run the unit tests:
+
+    root@d9ccf58f65ab:/code/depthmapX/build# ./cliTest/cliTest && ./GuiUnitTest/GuiUnitTest && ./genlibTest/genlibTest && ./salaTest/salaTest
+
+Check [[Regression Testing]] for running the regression tests.
+
+Run the depthmapX executable (obviously not on docker as it needs an X server)
+    
+    /home/sar/code/depthmapX/build$ ./GuiApp/depthmapX
+
 # Deployment
 The build phase will generate the required executables (.exe, .app) for running depthmapX in the system it was built in, but to distribute them, the various QT libraries need to be bundled with them.
 
