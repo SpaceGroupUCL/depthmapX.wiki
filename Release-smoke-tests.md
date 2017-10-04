@@ -14,7 +14,8 @@ A binary should only be released if all things listed here actually work - and t
 - create a new file and import a DXF
 - import a rather large DXF
 - check that values can be displayed as table and exported as csv
-
+- check zoom in and out works via mouse wheel, button and menu
+ 
 ## VGA
 - create a grid, fill, run connectivity, link
 - run all analysis types
