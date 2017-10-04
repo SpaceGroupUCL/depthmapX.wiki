@@ -18,3 +18,13 @@ A binary should only be released if all things listed here actually work - and t
 ## VGA
 - create a grid, fill, run connectivity, link
 - run all analysis types
+- create an isovist
+- turn grid on/off
+- step depth
+
+## Axial / Segment
+- Convert from drawing to axial
+- Create and Delete a line
+
+## Convex
+- Create and Delete a polygon
