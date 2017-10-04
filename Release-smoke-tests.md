@@ -4,7 +4,7 @@ This is a list of things that need to be checked manually before a binary is rel
 
 Every time we break something in a release and a user complains about it (or we notice something is broken) that cannot be tested via the regression test framework, an entry should be created here. 
 
-A binary Skype only be released if all things listed here actually work - and this should be done on all target platforms.
+A binary should only be released if all things listed here actually work - and this should be done on all target platforms.
 
 # Tests
 
