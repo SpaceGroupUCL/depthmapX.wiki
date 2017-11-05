@@ -1,5 +1,6 @@
+- Changed the main map window to one using OpenGL
 - Allowed dxf to parse blocks of in deep hierarchies (block within a block, blockception)
-- Removed paftl from dxf
+- Removed paftl from dxf, p2dpoly and pafmath
 - Created tests for dxf parsing
 - Forced agent analysis with occlusion look to prompt for isovist analysis first
 - Made the EPS export scale optional
