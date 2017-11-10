@@ -1,4 +1,5 @@
 - Changed the main map window to one using OpenGL
+- Removed idepthmap, idepthmapx and gmlmap
 - Allowed dxf to parse blocks of in deep hierarchies (block within a block, blockception)
 - Removed paftl from dxf, p2dpoly and pafmath
 - Created tests for dxf parsing
