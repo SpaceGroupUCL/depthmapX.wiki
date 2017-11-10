@@ -13,6 +13,8 @@ A binary should only be released if all things listed here actually work - and t
 - save a graph file and open it again. If no graph version update, check it can be opened in the previously released version
 - create a new file and import a DXF
 - import a rather large DXF
+- import two dxfs
+- import CSV
 - check that values can be displayed as table and exported as csv
 - check zoom in and out works via mouse wheel, button and menu
  
@@ -22,6 +24,8 @@ A binary should only be released if all things listed here actually work - and t
 - create an isovist
 - turn grid on/off
 - step depth
+- make all-line map inside plan and then outside
+- do the above vice-versa
 
 ## Axial / Segment
 - Convert from drawing to axial
