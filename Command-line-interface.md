@@ -1,37 +1,37 @@
-The current help message when one calls the Commend-line interface:
+### Usage:
+    depthmapXcli -m <mode> -f <filename> -o <output file> [-s] [mode options]
+    depthmapXcli -h prints this help text
+                 -s enables simple mode
+                 -t <times.csv> enables output of runtimes as csv file
 
-    Usage: depthmapXcli -m <mode> -f <filename> -o <output file> [-s] [mode options]
-           depthmapXcli -h prints this help text
-    -s enables simple mode
-    -t <times.csv> enables output of runtimes as csv file
-    Possible modes are:
-      VGA
-      LINK
-      VISPREP
-      AXIAL
-      AGENTS
-      ISOVIST
-      EXPORT
-      IMPORT
+### Possible modes:
+* VGA
+* LINK
+* VISPREP
+* AXIAL
+* AGENTS
+* ISOVIST
+* EXPORT
+* IMPORT
     
-    Mode options for VGA:
+### VGA (Visibility Graph analysis):
     -vm <vga mode> one of isovist, visiblity, metric, angular, thruvision
     -vg turn on global measures for visibility, requires radius between 1 and 99 or n
     -vl turn on local measures for visibility
     -vr set visibility radius
     
-    Mode options for LINK:
+### LINK:
     -lf <links file>
     -lnk <single link coordinates> provided in csv (x1,y1,x2,y2) for example "0.1,0.2,0.2,0.4" to create a link from 0.1,0.2 to 0.2,0.4. Provide multiple times for multiple links
     
-    Mode options for VISPREP (visual analysis preparation) are:
+### VISPREP (Visual analysis preparation):
       -pg <gridsize> floating point number defining the grid spacing
       -pp <fillpoint> point where to fill. Can be repeated
       -pf <fillpoint file> a file with a point per line to fill
       -pr <max visibility> restrict visibility (-1 is unrestricted, default)
       -pb Make boundary graph
     
-    Mode options for Axial Analysis:
+### AXIAL (Axial Analysis):
       -xl <x>,<y> Calculate all lines map from this seed point (can be used more than once)
       -xf Calculate fewest lines map from all lines map
       -xu Process unlink data (not yet supported)
@@ -44,7 +44,7 @@ The current help message when one calls the Commend-line interface:
        -xar Inlcude RA, RRA and total depth
     
     
-    Mode options for AGENTS:
+### AGENTS (Agent analysis):
     -am <agent mode> one of:
         standard
         los-length (Line of Sight length)
@@ -78,11 +78,16 @@ The current help message when one calls the Commend-line interface:
       pointing to the right.
     
     
-    Mode options for EXPORT:
+### EXPORT:
     -em <export mode> one of:
         pointmap-data-csv
         pointmap-connections-csv
     
-    Mode options for IMPORT:
+### IMPORT:
        The file provided by -f here will be used as the base. If that fileis not a graph, a new graph will be created and the file will be imported
        -if <file(s) to import> one or more files to import
+Examples:
+
+Importing a dxf:
+
+`./depthmapXcli -f in.dxf -o out.graph`
