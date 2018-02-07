@@ -1,3 +1,5 @@
+This should be a list of all relevant changes to depthmapX, and which release they have gone into. Anything below a release header is included in that release, anything above the latest release is not released yet.
+
 - Replaced locking via bool flags with mutexes
 
 **Release 0.60**
