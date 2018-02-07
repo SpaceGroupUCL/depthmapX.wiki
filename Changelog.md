@@ -1,6 +1,6 @@
 - Replaced locking via bool flags with mutexes
 
-** Release 0.60 **
+**Release 0.60**
 - Changed the main map window to one using OpenGL
 - Removed idepthmap, idepthmapx and gmlmap
 - Allowed dxf to parse blocks of in deep hierarchies (block within a block, blockception)
