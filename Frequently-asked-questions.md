@@ -1,0 +1,2 @@
+### I only get Integration [HH] when I run the analysis. How can I get the rest of the metrics?
+You can get all the metrics in the analysis if you go to the Preferences of the application and uncheck "Simple Mode"
