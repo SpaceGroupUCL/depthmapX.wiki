@@ -1,7 +1,17 @@
 This should be a list of all relevant changes to depthmapX, and which release they have gone into. Anything below a release header is included in that release, anything above the latest release is not released yet.
 
-- Re-enabled warnings coming from various heavy operations ([PR 152](https://github.com/SpaceGroupUCL/depthmapX/pull/152))
+- Re-enabled warnings coming from various heavy operations ([PR #152](https://github.com/SpaceGroupUCL/depthmapX/pull/152))
+- Made sure the "Add column" button is disabled if there's no visible map ([PR #151](https://github.com/SpaceGroupUCL/depthmapX/pull/151))
+- Fixed a bug where depthmapX would crash if two consecutive all-line maps were made into one drawing ([Issue #94](https://github.com/SpaceGroupUCL/depthmapX/issues/94))
+- Fixed opening .graph files in mac-os by double clicking and provided a .graph file icon ([PR #128](https://github.com/SpaceGroupUCL/depthmapX/pull/128))
+- Fixed the drawing layer tree when more htan one dxf is imported ([PR #125](https://github.com/SpaceGroupUCL/depthmapX/pull/125))
+- Allowed the CLI to show the version of the application ([PR #127](https://github.com/SpaceGroupUCL/depthmapX/pull/127))
+- Allowed the CLI to calculate step-depth in pointmaps ([PR #129](https://github.com/SpaceGroupUCL/depthmapX/pull/129))
+
+- Replaced many custom containers to STL containers ([PR #138](https://github.com/SpaceGroupUCL/depthmapX/pull/138), [PR #139](https://github.com/SpaceGroupUCL/depthmapX/pull/139), [PR #142](https://github.com/SpaceGroupUCL/depthmapX/pull/142), [PR #144](https://github.com/SpaceGroupUCL/depthmapX/pull/144), [PR #134](https://github.com/SpaceGroupUCL/depthmapX/pull/134), [PR #135](https://github.com/SpaceGroupUCL/depthmapX/pull/135))
+- Provided an axial map and an all-line map without continuous Refs for testing the STL maps  ([PR #143](https://github.com/SpaceGroupUCL/depthmapX/pull/143), [PR #146](https://github.com/SpaceGroupUCL/depthmapX/pull/146), [PR #148](https://github.com/SpaceGroupUCL/depthmapX/pull/149))
 - Replaced locking via bool flags with mutexes
+- General cleanup ([PR 133](https://github.com/SpaceGroupUCL/depthmapX/pull/133))
 
 **Release 0.60**
 - Changed the main map window to one using OpenGL
