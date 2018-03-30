@@ -1,22 +1,22 @@
 ### Dead code that has been removed but could be useful:
 
 * Depthmap seems to have had the option to create evolving agents:
-  * QGraphDoc::OnEvoAgent [removed at: e985a51]
+  * QGraphDoc::OnEvoAgent <sup>[e985a51]</sup>
 
 * Bin display for debugging purposes:
-  * QGraphDoc::OnBinDisplay() [removed at: e985a51]
-  * QGraphDoc::OnShowBinDistances() [removed at: e985a51]
-  * CMSCommunicator::BINDISPLAY [removed at: e985a51]
+  * QGraphDoc::OnBinDisplay() <sup>[e985a51]</sup>
+  * QGraphDoc::OnShowBinDistances() <sup>[e985a51]</sup>
+  * CMSCommunicator::BINDISPLAY <sup>[e985a51]</sup>
 
 * Gates:
-  * QGraphDoc::OnAddGate() [removed at: e985a51]
-  * MetaGraph::convertPointsToShape() [removed at: e985a51]
+  * QGraphDoc::OnAddGate() <sup>[e985a51]</sup>
+  * MetaGraph::convertPointsToShape() <sup>[e985a51]</sup>
 
 * MIF export function:
-  * QGraphDoc::OnMagiMif() [removed at: e985a51]
+  * QGraphDoc::OnMagiMif() <sup>[e985a51]</sup>
 
 * Red button tests the rapid agent program (sic):
-  * QGraphDoc::OnRedButton() [removed at: e985a51]
+  * QGraphDoc::OnRedButton() <sup>[e985a51]</sup>
 
 * Buffering type function, just for points for the time being (sic):
-  * ShapeMap::withinRadius(const Point2f& pt, double radius, std::vector<int>& bufferset) [removed at: e985a51]
+  * ShapeMap::withinRadius(const Point2f& pt, double radius, std::vector<int>& bufferset) <sup>[e985a51]</sup>
