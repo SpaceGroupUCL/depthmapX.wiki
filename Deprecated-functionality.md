@@ -20,3 +20,12 @@
 
 * Buffering type function, just for points for the time being (sic):
   * ShapeMap::withinRadius(const Point2f& pt, double radius, std::vector<int>& bufferset) <sup>[e985a51]</sup>
+
+* Axial: Remove all links:
+  * QGraphDoc::OnToolsAxialClearLinks()
+
+* Show text in the map:
+  * QGraphDoc::OnViewShowText()
+
+* Get the first crossing point of lines with lines... (sic)
+  * SpacePixel::getFirstCrossingPoint()
