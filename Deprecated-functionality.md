@@ -31,10 +31,10 @@
   * SpacePixel::getFirstCrossingPoint() <sup>[89f3c62]</sup>
 
 * Switch the layout direction:
-  * MainWindow::switchLayoutDirection()
+  * MainWindow::switchLayoutDirection() <sup>[2272aaa]</sup>
 
 * Zoom to selection
 
 * Import lines/points as shapemap (instead of as drawing layer)
-  * MetaGraph::importLinesAsShapeMap()
-  * MetaGraph::importPointsAsShapeMap()
+  * MetaGraph::importLinesAsShapeMap() <sup>[2272aaa]</sup>
+  * MetaGraph::importPointsAsShapeMap() <sup>[2272aaa]</sup>
