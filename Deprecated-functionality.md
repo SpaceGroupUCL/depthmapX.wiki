@@ -22,10 +22,19 @@
   * ShapeMap::withinRadius(const Point2f& pt, double radius, std::vector<int>& bufferset) <sup>[e985a51]</sup>
 
 * Axial: Remove all links:
-  * QGraphDoc::OnToolsAxialClearLinks()
+  * QGraphDoc::OnToolsAxialClearLinks() <sup>[89f3c62]</sup>
 
 * Show text in the map:
-  * QGraphDoc::OnViewShowText()
+  * QGraphDoc::OnViewShowText() <sup>[89f3c62]</sup>
 
 * Get the first crossing point of lines with lines... (sic)
-  * SpacePixel::getFirstCrossingPoint()
+  * SpacePixel::getFirstCrossingPoint() <sup>[89f3c62]</sup>
+
+* Switch the layout direction:
+  * MainWindow::switchLayoutDirection()
+
+* Zoom to selection
+
+* Import lines/points as shapemap (instead of as drawing layer)
+  * MetaGraph::importLinesAsShapeMap()
+  * MetaGraph::importPointsAsShapeMap()
