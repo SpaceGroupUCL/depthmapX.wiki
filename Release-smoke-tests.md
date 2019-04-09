@@ -46,11 +46,12 @@ A binary should only be released if all things listed here actually work - and t
 - do the above vice-versa
 
 ## Axial / Segment
-- Convert from drawing to axial
-- Convert from drawing to segment
-- Convert from drawing to convex
-- Convert from axial to segment
-- Create and Delete a line
+- convert:
+  - drawing to axial
+  - drawing to segment
+  - drawing to convex
+  - axial to segment
+- create and Delete a line
 
 ## Convex
-- Create and Delete a polygon
+- create and Delete a polygon
