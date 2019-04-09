@@ -12,18 +12,20 @@ A binary should only be released if all things listed here actually work - and t
 - open a graph file created in an older version (e.g gallery.graph)
 - save a graph file and open it again. If no graph version update, check it can be opened in the previously released version
 - create a new file and import a DXF (testdata/barnsbury_extended1.dxf)
-- import a rather large DXF (testdata/barnsbury_extended2.dxf)
-- import MIF/MID files (testdata/barnsbury_segment_lines.mif)
-- import NTF file (testdata/simple_axial_lines.ntf)
-- import line CSV (testdata/gallery_connected_merge_links.txt)
-- import point CSV (testdata/gallery_graph_vga.txt)
-- import RT1 (testdata/barnsbury_axial.RT1)
-- import two dxfs
+- import:
+  - a rather large DXF (testdata/barnsbury_extended2.dxf)
+  - MIF/MID files (testdata/barnsbury_segment_lines.mif)
+  - NTF file (testdata/simple_axial_lines.ntf)
+  - line CSV (testdata/gallery_connected_merge_links.txt)
+  - point CSV (testdata/gallery_graph_vga.txt)
+  - RT1 (testdata/barnsbury_axial.RT1)
+  - two dxfs
 - check that values can be displayed as table and exported as csv
 - check zoom in and out works via mouse wheel, button and menu
-- create new axial map
-- create new segment map
-- create new convex map
+- create new map:
+  - axial
+  - segment
+  - convex
  
 ## VGA
 - create a grid, fill, run connectivity, link
