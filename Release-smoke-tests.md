@@ -21,6 +21,9 @@ A binary should only be released if all things listed here actually work - and t
 - import two dxfs
 - check that values can be displayed as table and exported as csv
 - check zoom in and out works via mouse wheel, button and menu
+- create new axial map
+- create new segment map
+- create new convex map
  
 ## VGA
 - create a grid, fill, run connectivity, link
