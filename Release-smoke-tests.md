@@ -20,6 +20,7 @@ A binary should only be released if all things listed here actually work - and t
   - point CSV (testdata/gallery_graph_vga.txt)
   - RT1 (testdata/barnsbury_axial.RT1)
   - two dxfs
+  - two point CSVs (make sure both are fully there after the second import)
 - check that values can be displayed as table and exported as csv
 - check zoom in and out works via mouse wheel, button and menu
 - create new map:
